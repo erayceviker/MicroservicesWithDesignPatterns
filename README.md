@@ -6,9 +6,9 @@ Bu proje, .NET ortamında mikroservis mimarisini kullanan dağıtık sistemlerde
 
 Bu repozitör, Saga deseninin iki temel yaklaşımını ayrı branch'lerde sunmaktadır:
 
-*   **orchestration-saga branch'i**: Bu branch, **Orkestrasyon (Orchestration)** tabanlı Saga desenini içerir. Bu yaklaşımda, tüm süreç merkezi bir orkestratör (`SagaStateMachine`) tarafından yönetilir. Orkestratör, hangi işlemin yapılacağını, hangi servisin çağrılacağını ve hata durumunda hangi telafi edici işlemlerin tetikleneceğini bilir.
+*   **`SagaOrchestrationPattern` branch'i**: Bu branch, **Orkestrasyon (Orchestration)** tabanlı Saga desenini içerir. Bu yaklaşımda, tüm süreç merkezi bir orkestratör (`SagaStateMachine`) tarafından yönetilir. Orkestratör, hangi işlemin yapılacağını, hangi servisin çağrılacağını ve hata durumunda hangi telafi edici işlemlerin tetikleneceğini bilir.
 
-*   **choreography-saga branch'i**: Bu branch, **Koreografi (Choreography)** tabanlı Saga desenini içerir. Bu yaklaşımda merkezi bir yönetici yoktur. Servisler, birbirlerinin yayınladığı olayları (events) dinleyerek ne yapacaklarına karar verirler ve gevşek bağlı (loosely coupled) bir şekilde iletişim kurarlar.
+*   **`SagaChoreographyPattern` branch'i**: Bu branch, **Koreografi (Choreography)** tabanlı Saga desenini içerir. Bu yaklaşımda merkezi bir yönetici yoktur. Servisler, birbirlerinin yayınladığı olayları (events) dinleyerek ne yapacaklarına karar verirler ve gevşek bağlı (loosely coupled) bir şekilde iletişim kurarlar.
 
 > İlgilendiğiniz implementasyonu incelemek için lütfen ilgili branch'e geçiş yapınız.
 
@@ -56,9 +56,9 @@ This project was developed to demonstrate two different approaches to the **Saga
 
 This repository presents the two primary approaches of the Saga pattern in separate branches:
 
-*   **orchestration-saga branch**: This branch contains the **Orchestration-based** Saga pattern. In this approach, the entire process is managed by a central orchestrator (`SagaStateMachine`). The orchestrator knows which operations to execute, which services to call, and which compensating transactions to trigger in case of a failure.
+*   **`SagaOrchestrationPattern` branch**: This branch contains the **Orchestration-based** Saga pattern. In this approach, the entire process is managed by a central orchestrator (`SagaStateMachine`). The orchestrator knows which operations to execute, which services to call, and which compensating transactions to trigger in case of a failure.
 
-*   **choreography-saga branch**: This branch contains the **Choreography-based** Saga pattern. In this approach, there is no central coordinator. Services decide what to do by listening to events published by other services, communicating in a loosely coupled manner.
+*   **`SagaChoreographyPattern` branch**: This branch contains the **Choreography-based** Saga pattern. In this approach, there is no central coordinator. Services decide what to do by listening to events published by other services, communicating in a loosely coupled manner.
 
 > Please check out the respective branch to review the implementation you are interested in.
 
